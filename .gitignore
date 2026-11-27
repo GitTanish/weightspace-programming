@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Generated data and results
+data/
+outputs/
+models/
+checkpoints/
+results/
+figures/
+prompts/
+*.json
+*.csv
+*.pth
+*.pt
+*.png
+*.pdf
+
+# Deferred / untracked experiments (only 01_cartpole is tracked)
+02_catch/
+03_mountaincar/
+04_drone_audit/
+
+# Tools
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
