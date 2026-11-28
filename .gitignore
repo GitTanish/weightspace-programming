@@ -26,8 +26,7 @@ prompts/
 *.png
 *.pdf
 
-# Deferred / untracked experiments (only 01_cartpole is tracked)
-02_catch/
+# Deferred / untracked experiments
 03_mountaincar/
 04_drone_audit/
 
